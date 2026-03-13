@@ -1,0 +1,12 @@
+{
+  "name": "pulse-dashboard",
+  "version": "1.0.0",
+  "description": "Lightweight analytics dashboard starter template",
+  "scripts": {
+    "build": "python3 build.py",
+    "dev": "python3 -m http.server 8080 --directory src",
+    "preview": "python3 -m http.server 8080 --directory dist"
+  },
+  "keywords": ["analytics", "dashboard", "starter", "template"],
+  "license": "MIT"
+}

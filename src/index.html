@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{PULSE_APP_NAME}}</title>
+    <!-- INLINE_STYLES -->
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <div class="logo">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                    <circle cx="14" cy="14" r="12" stroke="currentColor" stroke-width="2"/>
+                    <polyline points="6,16 10,12 14,18 18,8 22,14" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>{{PULSE_APP_NAME}}</span>
+            </div>
+            <div class="header-meta">
+                <span class="env-badge">{{NODE_ENV}}</span>
+                <span class="clock" id="clock"></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="metrics">
+            <div class="card">
+                <div class="card-label">Active Users</div>
+                <div class="card-value" data-target="2847">0</div>
+                <div class="card-delta positive">+12.4%</div>
+            </div>
+            <div class="card">
+                <div class="card-label">Revenue (MRR)</div>
+                <div class="card-value" data-target="48200" data-prefix="$">$0</div>
+                <div class="card-delta positive">+8.2%</div>
+            </div>
+            <div class="card">
+                <div class="card-label">Events Today</div>
+                <div class="card-value" data-target="184300">0</div>
+                <div class="card-delta neutral">-0.3%</div>
+            </div>
+            <div class="card">
+                <div class="card-label">Conversion</div>
+                <div class="card-value" data-target="3.42" data-suffix="%" data-decimals="2">0%</div>
+                <div class="card-delta positive">+0.8%</div>
+            </div>
+        </section>
+
+        <section class="chart-section">
+            <div class="chart-header">
+                <h2>Weekly Traffic</h2>
+                <div class="chart-legend">
+                    <span class="legend-dot primary"></span> Visitors
+                    <span class="legend-dot secondary"></span> Conversions
+                </div>
+            </div>
+            <div class="chart-container">
+                <svg id="chart" viewBox="0 0 700 200" preserveAspectRatio="none"></svg>
+            </div>
+        </section>
+
+        <section class="activity">
+            <h2>Recent Activity</h2>
+            <div class="activity-list" id="activity-list"></div>
+        </section>
+    </main>
+
+    <footer>
+        <span>Pulse Analytics v1.0.0</span>
+        <span>Tracking ID: {{ANALYTICS_TRACKING_ID}}</span>
+    </footer>
+
+    <!-- INLINE_SCRIPTS -->
+</body>
+</html>
